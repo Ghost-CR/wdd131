@@ -1,0 +1,344 @@
+/* CSS */
+.color-1 {
+    color: #3c2a30;
+}
+.color-2 {
+    color: #5d4c4b;
+}
+.color-3 {
+    color: #79676c;
+}
+.color-4 {
+    color: #c5b6a6;
+}
+.color-5 {
+    color: #eae4d2;
+}
+
+/* CSS Variables */
+:root {
+    --color-1: #3c2a30;
+    --color-2: #5d4c4b;
+    --color-3: #79676c;
+    --color-4: #c5b6a6;
+    --color-5: #eae4d2;
+    --font-heading: "Cormorant Garamond", Georgia, serif;
+    --font-body: "Inter", Arial, sans-serif;
+}
+
+body {
+    width: min(100%, 38rem);
+    min-height: 100vh;
+    margin: 0 auto;
+    font-family: var(--font-body);
+    background-color: var(--color-5);
+    color: var(--color-1);
+}
+
+.site-header {
+    box-sizing: border-box;
+    min-height: 4.75rem;
+    padding: 0.75rem 1.25rem;
+    display: flex;
+    align-items: center;
+    background-color: var(--color-1);
+    color: var(--color-5);
+}
+
+.site-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.site-logo {
+    width: 2.9rem;
+    height: 2.9rem;
+    flex: 0 0 2.9rem;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background-color: var(--color-5);
+    font-size: 1.6rem;
+    line-height: 1;
+}
+
+.site-kicker {
+    margin: 0 0 0.15rem;
+    color: var(--color-4);
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.site-header h1 {
+    margin: 0;
+    color: var(--color-5);
+    font-size: 1.45rem;
+    font-weight: 600;
+    line-height: 1.1;
+}
+
+main {
+    padding: 1rem 1.25rem;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+}
+
+.color-palette {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+    gap: 1rem;
+    margin: 1rem 0;
+    padding: 0;
+    list-style: none;
+}
+
+.color-palette li {
+    overflow: hidden;
+    border: 1px solid var(--color-4);
+    border-radius: 0.5rem;
+    background-color: var(--color-5);
+}
+
+.color-palette .swatch {
+    display: block;
+    min-height: 4rem;
+}
+
+.swatch-wood {
+    background-color: var(--color-1);
+}
+
+.swatch-don-juan {
+    background-color: var(--color-2);
+}
+
+.swatch-spicy-pink {
+    background-color: var(--color-3);
+}
+
+.swatch-bison {
+    background-color: var(--color-4);
+}
+
+.swatch-white-rock {
+    background-color: var(--color-5);
+}
+
+.color-palette li strong,
+.color-palette li p {
+    display: block;
+    margin: 0;
+    padding: 0.4rem 0.75rem;
+}
+
+.color-palette li strong {
+    color: var(--color-1);
+}
+
+.color-palette li p {
+    color: var(--color-2);
+}
+
+.type-specimens {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.type-specimen {
+    padding: 1rem;
+    border: 1px solid var(--color-4);
+    border-left: 0.25rem solid var(--color-3);
+    border-radius: 0.5rem;
+    background-color: var(--color-5);
+}
+
+.type-specimen h3 {
+    margin: 0.5rem 0;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.type-role {
+    color: var(--color-2);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.type-body-sample {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.siteplan-wireframes {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.wireframe-figure {
+    min-width: 0;
+    margin: 0;
+}
+
+#wireframes p:nth-of-type(2) {
+    font-size: 0.875rem;
+}
+
+.wireframe-figure figcaption {
+    margin-bottom: 0.5rem;
+    color: var(--color-2);
+    font-weight: 600;
+}
+
+.wireframe {
+    padding: 0.65rem;
+    border: 1px solid var(--color-4);
+    border-radius: 0.5rem;
+    background-color: var(--color-5);
+    color: var(--color-1);
+    font-family: var(--font-body);
+}
+
+.wireframe-mobile {
+    width: min(100%, 18rem);
+    margin-inline: auto;
+}
+
+.wireframe-header {
+    min-height: 2.25rem;
+    padding: 0.45rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    background-color: var(--color-1);
+    color: var(--color-5);
+    font-size: 0.65rem;
+    font-weight: 600;
+}
+
+.wireframe-menu {
+    padding: 0.2rem 0.35rem;
+    border: 1px solid var(--color-4);
+    border-radius: 0.2rem;
+}
+
+.wireframe-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.4rem;
+    padding-block: 0.5rem;
+}
+
+.wireframe-block {
+    min-height: 2rem;
+    padding: 0.4rem;
+    display: grid;
+    place-items: center;
+    border: 1px dashed var(--color-3);
+    border-radius: 0.25rem;
+    background-color: var(--color-4);
+    color: var(--color-1);
+    font-size: 0.65rem;
+    font-weight: 500;
+    text-align: center;
+}
+
+.wireframe-block-large {
+    min-height: 3.5rem;
+    background-color: var(--color-5);
+}
+
+.wireframe-section-title {
+    margin: 0.45rem 0 0.3rem;
+    color: var(--color-2);
+    font-family: var(--font-body);
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+}
+
+.wireframe-cards {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.35rem;
+}
+
+.wireframe-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.35rem;
+}
+
+.wireframe-desktop .wireframe-header {
+    font-size: 0.5rem;
+}
+
+.wireframe-desktop .wireframe-hero,
+.wireframe-desktop .wireframe-feature {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.wireframe-desktop .wireframe-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.wireframe-planner {
+    margin-top: 0.5rem;
+    border: 0;
+    background-color: var(--color-2);
+    color: var(--color-5);
+}
+
+.wireframe-footer {
+    margin-top: 0.5rem;
+    padding: 0.4rem;
+    background-color: var(--color-1);
+    color: var(--color-5);
+    font-size: 0.65rem;
+    text-align: center;
+}
+
+@media (min-width: 48rem) {
+    .siteplan-wireframes {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+    }
+
+}
+
+
+@media (max-width: 26rem) {
+    .site-header {
+        padding-inline: 0.75rem;
+    }
+
+    .site-logo {
+        width: 2.5rem;
+        height: 2.5rem;
+        flex-basis: 2.5rem;
+        font-size: 1.4rem;
+    }
+
+    .site-header h1 {
+        font-size: 1.2rem;
+    }
+
+    .site-kicker {
+        font-size: 0.55rem;
+    }
+
+    main {
+        padding-inline: 0.75rem;
+    }
+}

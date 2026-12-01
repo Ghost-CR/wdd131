@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Breve descripción de la página.">
+    <meta name="author" content="Tu nombre">
+    <title>Lima in a Weekend | Travel Guide</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="scripts/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="site-brand">
+            <span class="site-logo" aria-hidden="true">🦉</span>
+            <div class="site-brand-text">
+                <p class="site-kicker">Website Planning Document</p>
+                <h1>Site Plan: Lima in a Weekend</h1>
+            </div>
+        </div>
+    </header>
+
+    <main>
+    <section>
+        <h2>Site Name</h2>
+        <p><strong>Lima's Owl Statue</strong> - “Owl Statue” is a reference to The Legend of Zelda: Majora’s Mask, where the statues serve as travel points. I chose this name because my website helps visitors mark destinations and plan a short trip through Lima.</p>
+    </section>
+    <section>
+        <h2>Site Purpose</h2>
+        <p>The purpose of Owl Statue: Lima is to help visitors plan a short weekend trip to Lima, Peru. The site introduces key neighborhoods and attractions, highlights local food and culture, and provides an interactive form visitors can use to create and save a personalized itinerary.</p>
+    </section>
+    <section>
+        <h2>Scenarios</h2>
+        <ul>
+            <li>Which neighborhoods and attractions should I visit during a weekend in Lima?</li>
+            <li>Where can I find traditional Peruvian food and learn about Lima’s local culture?</li>
+            <li>How can I create and save a short itinerary for my visit?</li>
+        </ul>
+    </section>
+    <section id="color-schema">
+    <h2>Color Schema</h2>
+
+    <ul class="color-palette">
+        <li>
+        <span class="swatch swatch-wood" aria-hidden="true"></span>
+        <strong>#3C2A30</strong>
+        <p>Headings, body text, header, and footer</p>
+        </li>
+
+        <li>
+        <span class="swatch swatch-don-juan" aria-hidden="true"></span>
+        <strong>#5D4C4B</strong>
+        <p>Navigation and buttons</p>
+        </li>
+
+        <li>
+        <span class="swatch swatch-spicy-pink" aria-hidden="true"></span>
+        <strong>#79676C</strong>
+        <p>Decorative accents and dividers</p>
+        </li>
+
+        <li>
+        <span class="swatch swatch-bison" aria-hidden="true"></span>
+        <strong>#C5B6A6</strong>
+        <p>Card backgrounds</p>
+        </li>
+
+        <li>
+        <span class="swatch swatch-white-rock" aria-hidden="true"></span>
+        <strong>#EAE4D2</strong>
+        <p>Page background</p>
+        </li>
+    </ul>
+    </section>
+    <section id="typography">
+        <h2>Typography</h2>
+        <p>Cormorant Garamond will be used for the site name and headings. Inter will be used for body text, navigation, buttons, and form controls.</p>
+        <div class="type-specimens">
+            <article class="type-specimen">
+                <p class="type-role">Headings · Cormorant Garamond</p>
+                <h3>Find your way through Lima.</h3>
+                <p>Used for the site name and page headings to create a classic, storybook feel.</p>
+            </article>
+            <article class="type-specimen">
+                <p class="type-role">Body and interface · Inter</p>
+                <p class="type-body-sample">Explore coastal neighborhoods, historic plazas, local food, and the small discoveries that make a weekend memorable.</p>
+                <p>Used for paragraphs, navigation, buttons, and form controls for clear reading.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="wireframes">
+        <h2>Wireframes</h2>
+            <p>These low-fidelity diagrams show the home page layout on mobile and wider screens. The blocks represent content areas and their relationships.</p>
+            <p>(This wireframe may change as development progresses.)</p>
+        <div class="siteplan-wireframes">
+            <figure class="wireframe-figure">
+                <figcaption>Mobile View</figcaption>
+                <div class="wireframe wireframe-mobile" role="img" aria-label="Mobile home page wireframe with a header, hero, destination cards, food and culture feature, itinerary form, and footer">
+                    <div class="wireframe-header"><span>LOGO + SITE NAME</span><span class="wireframe-menu">MENU</span></div>
+                    <div class="wireframe-hero">
+                        <div class="wireframe-block">HERO TITLE + INTRODUCTION + BUTTON</div>
+                        <div class="wireframe-block wireframe-block-large">HERO IMAGE / LIMA MAP</div>
+                    </div>
+                    <p class="wireframe-section-title">DESTINATIONS</p>
+                    <div class="wireframe-cards">
+                        <div class="wireframe-block">MIRAFLORES</div>
+                        <div class="wireframe-block">HISTORIC CENTER</div>
+                        <div class="wireframe-block">BARRANCO</div>
+                    </div>
+                    <p class="wireframe-section-title">FOOD &amp; CULTURE</p>
+                    <div class="wireframe-feature">
+                        <div class="wireframe-block">FEATURE IMAGE</div>
+                        <div class="wireframe-block">DESCRIPTION + LOCAL FOOD</div>
+                    </div>
+                    <div class="wireframe-block wireframe-planner">WEEKEND ITINERARY FORM</div>
+                    <div class="wireframe-footer">FOOTER</div>
+                </div>
+            </figure>
+
+            <figure class="wireframe-figure">
+                <figcaption>Desktop / Wider View</figcaption>
+                <div class="wireframe wireframe-desktop" role="img" aria-label="Desktop home page wireframe with a horizontal header, two-column hero, three destination cards, food and culture feature, itinerary form, and footer">
+                    <div class="wireframe-header"><span>LOGO + SITE NAME</span><span>EXPLORE &nbsp; DESTINATIONS &nbsp; FOOD &amp; CULTURE &nbsp; PLANNER</span></div>
+                    <div class="wireframe-hero">
+                        <div class="wireframe-block wireframe-block-large">HERO TITLE + INTRODUCTION + BUTTON</div>
+                        <div class="wireframe-block wireframe-block-large">HERO IMAGE / LIMA MAP</div>
+                    </div>
+                    <p class="wireframe-section-title">DESTINATIONS</p>
+                    <div class="wireframe-cards">
+                        <div class="wireframe-block">MIRAFLORES</div>
+                        <div class="wireframe-block">HISTORIC CENTER</div>
+                        <div class="wireframe-block">BARRANCO</div>
+                    </div>
+                    <p class="wireframe-section-title">FOOD &amp; CULTURE</p>
+                    <div class="wireframe-feature">
+                        <div class="wireframe-block">FEATURE IMAGE</div>
+                        <div class="wireframe-block">DESCRIPTION + LOCAL FOOD</div>
+                    </div>
+                    <div class="wireframe-block wireframe-planner">WEEKEND ITINERARY FORM</div>
+                    <div class="wireframe-footer">FOOTER</div>
+                </div>
+            </figure>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <!-- Información del pie de página -->
+    </footer>
+</body>
+</html>
