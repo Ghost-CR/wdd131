@@ -1,8 +1,5 @@
-:root {
-  --color-muted-text: #626267;
-}
-
 .product-review-form {
+  --color-muted-text: #626267;
   display: grid;
   gap: 1.25rem;
   max-width: 42rem;
