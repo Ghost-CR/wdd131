@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Confirmation page for your product review.">
+  <meta name="author" content="Gary Mueras">
+  <title>Review Confirmation | WDD 131</title>
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/base.css">
+  <link rel="stylesheet" href="styles/form.css">
+  <link rel="stylesheet" href="styles/review.css">
+  <script src="../scripts/getdates.js" defer></script>
+  <script src="scripts/review.js" defer></script>
+</head>
+<body>
+  <header>
+    <span id="course-title">WDD 131: Dynamic Web Fundamentals</span>
+  </header>
+
+  <main>
+    <h1>Review Confirmation</h1>
+    <section class="card confirmation-card" aria-labelledby="confirmation-title">
+      <h2 id="confirmation-title">Thank you for your review</h2>
+      <p id="review-status" role="status" aria-live="polite">Loading your review...</p>
+
+      <dl id="review-summary" class="review-summary" hidden>
+        <div>
+          <dt>Product</dt>
+          <dd id="summary-product"></dd>
+        </div>
+        <div>
+          <dt>Overall rating</dt>
+          <dd id="summary-rating"></dd>
+        </div>
+        <div>
+          <dt>Date of installation</dt>
+          <dd id="summary-date"></dd>
+        </div>
+        <div id="features-row">
+          <dt>Useful features</dt>
+          <dd><ul id="summary-features"></ul></dd>
+        </div>
+        <div id="written-review-row" hidden>
+          <dt>Written review</dt>
+          <dd id="summary-review"></dd>
+        </div>
+        <div id="user-name-row" hidden>
+          <dt>Your name</dt>
+          <dd id="summary-name"></dd>
+        </div>
+      </dl>
+
+      <p class="review-counter">Reviews completed: <strong id="review-count">0</strong></p>
+      <a class="return-link" href="form.html">Submit another review</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Gary Mueras | Peru</p>
+    <p id="lastModified"></p>
+  </footer>
+</body>
+</html>

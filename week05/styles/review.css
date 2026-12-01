@@ -1,0 +1,84 @@
+.confirmation-card {
+  max-width: 42rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 2rem);
+}
+
+.confirmation-card h2 {
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+}
+
+#review-status {
+  margin-block: 0.75rem 1rem;
+}
+
+.review-summary {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 1rem;
+}
+
+#review-summary[hidden],
+#written-review-row[hidden],
+#user-name-row[hidden] {
+  display: none;
+}
+
+.review-summary > div {
+  display: grid;
+  grid-template-columns: minmax(8rem, 0.4fr) minmax(0, 1fr);
+  gap: 1rem;
+  padding-block: 0.65rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.review-summary dt {
+  font-weight: 600;
+}
+
+.review-summary dd {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.review-summary ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.review-counter {
+  margin-top: 1.25rem;
+  padding: 0.85rem 1rem;
+  border-radius: 0.6rem;
+  background-color: var(--color-card-top);
+  text-align: center;
+}
+
+.return-link {
+  min-height: 2.75rem;
+  margin-top: 1rem;
+  padding: 0.65rem 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background-color: var(--color-primary);
+  color: var(--color-on-dark);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.return-link:hover {
+  filter: brightness(0.9);
+}
+
+@media (max-width: 34rem) {
+  .review-summary > div {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}

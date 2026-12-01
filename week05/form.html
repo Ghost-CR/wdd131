@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rate and review a product in this accessible WDD 131 product review form.">
+  <meta name="author" content="Gary Mueras">
+  <title>Product Review | WDD 131</title>
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/base.css">
+  <link rel="stylesheet" href="styles/form.css">
+  <script src="../scripts/getdates.js" defer></script>
+  <script src="scripts/form.js" defer></script>
+</head>
+<body>
+  <header>
+    <span id="course-title">WDD 131: Dynamic Web Fundamentals</span>
+  </header>
+
+  <main>
+    <h1>Product Review</h1>
+    <form class="card product-review-form" method="get" action="review.html">
+      <h2>Share your experience</h2>
+
+      <fieldset class="form-fieldset">
+        <legend>Product Information</legend>
+
+        <div class="form-field">
+          <label for="product-name">Product Name <span class="required-mark">*</span></label>
+          <select id="product-name" name="productName" required>
+            <option value="" disabled selected>Select a Product ...</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <span class="field-label" id="rating-label">Overall Rating <span class="required-mark">*</span></span>
+          <div class="rating-options" role="group" aria-labelledby="rating-label">
+            <div class="rating-option">
+              <input id="rating-1" type="radio" name="rating" value="1" required>
+              <label for="rating-1"><span aria-hidden="true">☆</span><span class="visually-hidden">1 star</span></label>
+            </div>
+            <div class="rating-option">
+              <input id="rating-2" type="radio" name="rating" value="2" required>
+              <label for="rating-2"><span aria-hidden="true">☆☆</span><span class="visually-hidden">2 stars</span></label>
+            </div>
+            <div class="rating-option">
+              <input id="rating-3" type="radio" name="rating" value="3" required>
+              <label for="rating-3"><span aria-hidden="true">☆☆☆</span><span class="visually-hidden">3 stars</span></label>
+            </div>
+            <div class="rating-option">
+              <input id="rating-4" type="radio" name="rating" value="4" required>
+              <label for="rating-4"><span aria-hidden="true">☆☆☆☆</span><span class="visually-hidden">4 stars</span></label>
+            </div>
+            <div class="rating-option">
+              <input id="rating-5" type="radio" name="rating" value="5" required>
+              <label for="rating-5"><span aria-hidden="true">☆☆☆☆☆</span><span class="visually-hidden">5 stars</span></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="installation-date">Date of Installation <span class="required-mark">*</span></label>
+          <input id="installation-date" name="installationDate" type="date" required>
+        </div>
+      </fieldset>
+
+      <fieldset class="form-fieldset">
+        <legend>Useful Features</legend>
+        <p class="field-hint">Select all the features you found useful.</p>
+        <div class="feature-options">
+          <label class="check-option" for="feature-durability">
+            <input id="feature-durability" name="features" type="checkbox" value="durability">
+            <span>Durability</span>
+          </label>
+          <label class="check-option" for="feature-ease-of-use">
+            <input id="feature-ease-of-use" name="features" type="checkbox" value="ease-of-use">
+            <span>Ease of use</span>
+          </label>
+          <label class="check-option" for="feature-performance">
+            <input id="feature-performance" name="features" type="checkbox" value="performance">
+            <span>Performance</span>
+          </label>
+          <label class="check-option" for="feature-design">
+            <input id="feature-design" name="features" type="checkbox" value="design">
+            <span>Design</span>
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="form-field">
+        <label for="written-review">Written Review <span class="optional-mark">(Optional)</span></label>
+        <textarea id="written-review" name="writtenReview" rows="5"></textarea>
+      </div>
+
+      <div class="form-field">
+        <label for="user-name">Your Name <span class="optional-mark">(Optional)</span></label>
+        <input id="user-name" name="userName" type="text" autocomplete="name">
+      </div>
+
+      <div class="submit-area">
+        <label class="visually-hidden" for="submit-review">Submit your product review</label>
+        <input class="form-submit" id="submit-review" type="submit" value="Submit Review">
+        <p class="required-note"><span class="required-mark">*</span> Required fields</p>
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Gary Mueras | Peru</p>
+    <p id="lastModified"></p>
+  </footer>
+</body>
+</html>
