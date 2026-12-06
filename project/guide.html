@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Lima's historic center, Miraflores, and Barranco with practical context, local food notes, and culture highlights.">
+  <meta name="author" content="Gary Mueras">
+  <title>Explore Lima | Owl Statue</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/project.css">
+  <script src="scripts/site.js" defer></script>
+  <script src="scripts/guide-data.js" defer></script>
+  <script src="scripts/guide.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Owl Statue: Lima home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" focusable="false">
+            <path d="M8 13 16 7l8 7 8-7 8 6v15c0 8-7 13-16 13S8 36 8 28V13Z"/>
+            <circle cx="18" cy="23" r="5"/><circle cx="30" cy="23" r="5"/>
+            <circle class="owl-pupil" cx="18" cy="23" r="1.6"/><circle class="owl-pupil" cx="30" cy="23" r="1.6"/>
+            <path d="m21 30 3-4 3 4-3 3-3-3Z"/>
+          </svg>
+        </span>
+        <span class="brand-copy"><strong>Owl Statue</strong><span>A Lima weekend guide</span></span>
+      </a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="guide.html" aria-current="page">Explore Lima</a>
+        <a href="#food">Food &amp; Culture</a>
+        <a href="planner.html">Weekend Planner</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-intro shell">
+      <p class="eyebrow">Neighborhood notes</p>
+      <h1>Explore Lima, one area at a time.</h1>
+      <p>These three starting points bring together history, coastal scenery, art, and everyday city life. Use the filters to focus your reading, then follow the links for trip-planning context.</p>
+    </section>
+
+    <section class="section shell" aria-labelledby="places-title">
+      <div class="filter-toolbar">
+        <h2 id="places-title">Places to begin</h2>
+        <div class="filter-controls" role="group" aria-label="Filter neighborhoods">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All areas</button>
+          <button class="filter-button" type="button" data-filter="history" aria-pressed="false">History</button>
+          <button class="filter-button" type="button" data-filter="coast" aria-pressed="false">Coast</button>
+          <button class="filter-button" type="button" data-filter="arts" aria-pressed="false">Arts &amp; culture</button>
+        </div>
+      </div>
+      <p id="filter-status" class="visually-hidden" aria-live="polite"></p>
+      <div class="destination-grid guide-grid" id="destination-grid"></div>
+      <noscript><p class="notice">Enable JavaScript to use the neighborhood filters and load the destination cards.</p></noscript>
+    </section>
+
+    <section class="food-feature food-feature-guide" id="food">
+      <div class="shell food-grid">
+        <figure class="food-image">
+          <img src="images/ceviche.webp" alt="A plate of Peruvian ceviche with onion and corn" width="900" height="601" loading="lazy" decoding="async">
+          <figcaption>Fresh flavors from Peru’s coast</figcaption>
+        </figure>
+        <div class="food-copy">
+          <p class="eyebrow">Food &amp; culture</p>
+          <h2>Make room for a meal.</h2>
+          <p>Lima is known for a varied food culture shaped by Peru’s regions and many influences. Ceviche, causa limeña, anticuchos, and lomo saltado are a few dishes you may see on local menus.</p>
+          <h3>Small ways to explore</h3>
+          <ul class="simple-list">
+            <li>Ask about the day’s fresh catch when choosing ceviche.</li>
+            <li>Try a market or neighborhood café alongside a destination restaurant.</li>
+            <li>Leave time to enjoy the meal instead of fitting too many stops into one day.</li>
+          </ul>
+          <a class="text-link" href="references.html#official-guides">See the sources behind this guide <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell travel-note">
+      <div class="note-card">
+        <p class="eyebrow">A gentle planning tip</p>
+        <h2>Group nearby stops together.</h2>
+        <p>Lima is a large city. Pick one main neighborhood for each part of your day, check opening times before you go, and leave a flexible window for getting around.</p>
+        <a class="button button-primary" href="planner.html">Save a weekend outline</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>© <span id="current-year"></span> Owl Statue: Lima <span class="footer-separator" aria-hidden="true">·</span> A student travel guide</p>
+      <a href="references.html">Sources &amp; image credits</a>
+    </div>
+  </footer>
+</body>
+</html>
