@@ -380,6 +380,68 @@ figure {
   margin-bottom: 0.6rem;
 }
 
+.weekend-itinerary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.itinerary-step {
+  min-width: 0;
+  padding: 1.2rem;
+  border: 1px solid rgb(93 76 75 / 24%);
+  border-top: 0.28rem solid var(--color-mauve);
+  border-radius: 0.75rem;
+  background: rgb(197 182 166 / 28%);
+}
+
+.itinerary-step .day-label {
+  margin-bottom: 0.45rem;
+  color: var(--color-earth);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.itinerary-step h3 {
+  margin-bottom: 0.55rem;
+}
+
+.itinerary-step > p:last-child {
+  margin-bottom: 0;
+  color: var(--color-plum);
+}
+
+.food-teaser {
+  padding-block: clamp(2rem, 5vw, 3.5rem);
+  background: var(--color-sand);
+}
+
+.food-teaser-inner {
+  display: grid;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.food-teaser .eyebrow {
+  margin-bottom: 0.35rem;
+  color: var(--color-earth);
+}
+
+.food-teaser h2 {
+  margin-bottom: 0.55rem;
+}
+
+.food-teaser p:not(.eyebrow) {
+  max-width: 48rem;
+  margin-bottom: 0;
+  color: var(--color-plum);
+}
+
 .destination-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -939,6 +1001,15 @@ figure {
 
   .destination-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .weekend-itinerary {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .food-teaser-inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 2rem;
   }
 
   .food-grid {
