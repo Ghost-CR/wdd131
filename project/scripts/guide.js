@@ -7,7 +7,7 @@ function createDestinationCard(place) {
 
   return `
     <article class="destination-card guide-card" id="${place.id}">
-      <img src="${place.image}" alt="${place.imageAlt}" width="${place.width}" height="${place.height}" loading="lazy" decoding="async">
+      <img src="${place.image}" srcset="${place.srcset}" sizes="${place.sizes}" alt="${place.imageAlt}" width="${place.width}" height="${place.height}" loading="lazy" decoding="async">
       <div class="card-copy">
         <p class="card-kicker">${place.categoryLabel}</p>
         <h3>${place.name}</h3>

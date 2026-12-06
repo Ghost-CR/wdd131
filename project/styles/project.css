@@ -461,7 +461,7 @@ figure {
 }
 
 .food-image figcaption {
-  color: var(--color-linen);
+  color: var(--color-plum);
 }
 
 .food-copy h2,
@@ -507,7 +507,7 @@ figure {
 }
 
 .weekend-callout .eyebrow {
-  color: var(--color-sand);
+  color: var(--color-linen);
 }
 
 .weekend-callout p:not(.eyebrow) {
@@ -582,6 +582,7 @@ figure {
 }
 
 .travel-note {
+  margin-top: clamp(1.5rem, 4vw, 3rem);
   padding-top: 0;
 }
 
@@ -609,6 +610,11 @@ figure {
 
 .note-card a:hover {
   color: var(--color-plum);
+}
+
+.note-card a.button-primary,
+.note-card a.button-primary:hover {
+  color: var(--color-linen);
 }
 
 .planner-layout {
