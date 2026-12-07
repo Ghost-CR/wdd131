@@ -284,14 +284,32 @@ figure {
 }
 
 .hero {
+  position: relative;
+  isolation: isolate;
   display: grid;
-  gap: 2rem;
-  align-items: center;
-  padding-block: clamp(2.4rem, 7vw, 5.8rem);
+  min-height: clamp(34rem, 72svh, 48rem);
+  align-items: end;
+  overflow: hidden;
+  background: var(--color-plum);
+}
+
+.hero::before {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgb(60 42 48 / 86%) 0%, rgb(60 42 48 / 74%) 100%),
+    linear-gradient(0deg, rgb(60 42 48 / 45%) 0%, transparent 58%);
+  content: "";
 }
 
 .hero-copy {
-  max-width: 40rem;
+  position: relative;
+  z-index: 2;
+  width: min(100% - 2 * var(--page-gutter), var(--content-width));
+  max-width: 56rem;
+  margin-inline: auto;
+  padding-block: clamp(3.5rem, 9vh, 6rem);
 }
 
 .eyebrow {
@@ -305,8 +323,10 @@ figure {
 }
 
 .hero h1 {
-  max-width: 11ch;
+  max-width: 16ch;
   margin-bottom: 1rem;
+  color: var(--color-linen);
+  font-size: clamp(3.5rem, 8vw, 6.5rem);
 }
 
 .hero-lede,
@@ -316,7 +336,46 @@ figure {
   font-size: clamp(1.05rem, 2vw, 1.2rem);
 }
 
-.hero-image,
+.hero .eyebrow,
+.hero .hero-lede {
+  color: var(--color-linen);
+}
+
+.hero .hero-lede {
+  max-width: 40rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero .button-primary {
+  background: var(--color-linen);
+  color: var(--color-plum);
+}
+
+.hero .button-primary:hover {
+  background: var(--color-sand);
+  color: var(--color-plum);
+}
+
+.hero .button-secondary {
+  border-color: var(--color-linen);
+  color: var(--color-linen);
+}
+
+.hero .button-secondary:hover {
+  background: var(--color-linen);
+  color: var(--color-plum);
+}
+
+.hero-image {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0;
+  background: var(--color-plum);
+}
+
 .food-image {
   overflow: hidden;
   border: 0.4rem solid rgb(234 228 210 / 75%);
@@ -327,20 +386,17 @@ figure {
 
 .hero-image img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 100%;
   object-fit: cover;
+  object-position: center 56%;
 }
 
-.hero-image figcaption,
 .food-image figcaption {
   padding: 0.55rem 0.8rem;
   color: var(--color-earth);
   font-size: 0.8rem;
 }
 
-.hero-image figcaption {
-  color: var(--color-plum);
-}
 
 .intro-band {
   background: var(--color-sand);
@@ -990,8 +1046,14 @@ figure {
     justify-content: flex-end;
   }
 
-  .hero {
-    grid-template-columns: minmax(0, 1.05fr) minmax(18rem, 0.95fr);
+  .hero::before {
+    background:
+      linear-gradient(90deg, rgb(60 42 48 / 92%) 0%, rgb(60 42 48 / 84%) 42%, rgb(60 42 48 / 76%) 70%, rgb(60 42 48 / 18%) 100%),
+      linear-gradient(0deg, rgb(60 42 48 / 45%) 0%, transparent 58%);
+  }
+
+  .hero-copy {
+    padding-block: clamp(4rem, 11vh, 7rem);
   }
 
   .intro-grid {
@@ -1076,15 +1138,15 @@ figure {
 
 @media (orientation: landscape) and (max-height: 34rem) {
   .hero {
-    padding-block: 1.8rem;
+    min-height: clamp(28rem, 85svh, 38rem);
+  }
+
+  .hero-copy {
+    padding-block: 1.6rem;
   }
 
   .hero h1 {
     font-size: clamp(2.7rem, 7vh, 4.4rem);
-  }
-
-  .hero-image img {
-    aspect-ratio: 16 / 9;
   }
 }
 
