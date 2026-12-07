@@ -1109,6 +1109,7 @@ figure {
     align-items: start;
   }
 
+  /* Arrange destination cards in two equal columns on tablet screens. */
   .destination-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: 1.25rem;
@@ -1121,18 +1122,21 @@ figure {
     margin-top: 0;
   }
 
+  /* Center a single result so it does not sit awkwardly at one side. */
   .destination-card:only-child {
     grid-column: 1 / -1;
     width: min(100%, 32rem);
     justify-self: center;
   }
 
+  /* Center the last card when an odd number of results leaves an open column. */
   .destination-card:not(:only-child):last-child:nth-child(odd) {
     grid-column: 1 / -1;
     width: calc(50% - 0.625rem);
     justify-self: center;
   }
 
+  /* Give the three itinerary steps equal space and align them in one row. */
   .weekend-itinerary {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     align-items: stretch;
@@ -1184,6 +1188,7 @@ figure {
 }
 
 @media (min-width: 64rem) {
+  /* Arrange destination cards in three equal columns on desktop screens. */
   .destination-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     column-gap: 1.5rem;
@@ -1208,6 +1213,7 @@ figure {
     justify-self: stretch;
   }
 
+  /* Place a pair of cards on opposite sides to keep the row balanced. */
   .destination-card:first-child:nth-last-child(2) {
     grid-column: 1;
   }
